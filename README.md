@@ -2,7 +2,7 @@
 
 AI and backend engineer from Tunis. I build AI features (LLMs, RAG, agents) and the back ends, web and mobile apps around them.
 
-[Portfolio](https://aziz-chaabi.vercel.app) | [LinkedIn](https://www.linkedin.com/in/mohamed-aziz-chaabi)
+[Portfolio](https://aziz-chaabi.vercel.app) | [LinkedIn](https://www.linkedin.com/in/mohamed-aziz-chaabi-148611243)
 
 ## Projects
 

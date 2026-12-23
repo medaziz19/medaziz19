@@ -1,23 +1,22 @@
 # Mohamed Aziz Chaabi
 
-AI and backend engineer from Tunis. I build AI features (LLMs, RAG, agents) and the back ends, web and mobile apps around them.
+Software engineer and full-stack developer from Tunis. I build web and mobile applications, from the backend to the user interface.
 
-[Portfolio](https://aziz-chaabi.vercel.app) | [LinkedIn](https://www.linkedin.com/in/mohamed-aziz-chaabi-148611243)
+[Portfolio](https://aziz-chaabi.vercel.app) | [LinkedIn](https://www.linkedin.com/in/mohamed-aziz-chaabi)
 
 ## Projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Cargo insurance platform** | Final-year project at STAR Assurances: AI-assisted insurance for sea, road and air freight. Private code. | Python, NestJS, LLMs, RAG |
-| **Enterprise AI Agent Factory** | Personal project: a platform to build and run AI agents. | Python, FastAPI, Semantic Kernel, Qdrant, React |
-| **Dialex** | Team project: a language-learning app. I built the Android app and worked on the backend. | Kotlin, Node.js, MongoDB |
-| **Nomadly** | Team project: an AI travel app. I built the trip planner. | Python, Flask, Gemini, Flutter |
+| **Cargo insurance platform** | Final-year project at STAR Assurances, built alone. Mobile app for clients, web dashboard for administrators. The code is confidential. | NestJS, Python, React, Flutter |
+| **Spare parts stock and sales** | Freelance, in a small team. Backend and Flutter screens. | NestJS, MySQL, Flutter |
+| **Nomadly** | Team project: a travel planner. I built the day-by-day plan service and the planner screen. | Python, Flask, Gemini, Flutter |
+| **Dialex** | Team project: a language-learning app. I worked on the Android app and the backend. | Kotlin, NestJS |
 
 ## Tech
 
-- **AI:** LLMs, RAG, agent orchestration, Semantic Kernel, Azure OpenAI, Gemini
-- **Backend:** Python, FastAPI, Flask, NestJS, Node.js
-- **Mobile and web:** Kotlin, Flutter, React
-- **Data and DevOps:** Qdrant, MongoDB, MySQL, Firebase, Docker, Git
+- **Backend:** NestJS, Node.js, Python, FastAPI, Flask, REST APIs
+- **Web and mobile:** React, Tailwind CSS, Flutter, Kotlin
+- **Data and tools:** MongoDB, MySQL, Firebase, Docker, Git
 
-Open to AI, backend and full-stack roles.
+Open to software engineer and full-stack roles.
